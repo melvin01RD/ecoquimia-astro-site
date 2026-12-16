@@ -1,12 +1,13 @@
 ---
 import { config } from "../config";
 import { PHONE_E164, EMAIL_COMMERCIAL, BUSINESS_HOURS } from "../config/business";
-import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from "@lucide/astro";
+import { Phone, Mail, MapPin, Clock } from "@lucide/astro";
+import SocialIcon from "./SocialIcon.astro";
 const year = new Date().getFullYear();
 
 const SOCIAL_LINKS = [
-  { label: "Instagram", href: "https://www.instagram.com/fumigadora_eco_quimia/", Icon: Instagram },
-  { label: "Facebook", href: "https://www.facebook.com/FumigadoraEcoQuimia", Icon: Facebook },
+  { label: "Instagram", href: "https://www.instagram.com/fumigadora_eco_quimia/", type: "instagram" },
+  { label: "Facebook", href: "https://www.facebook.com/FumigadoraEcoQuimia", type: "facebook" },
 ];
 ---
 
@@ -30,7 +31,7 @@ const SOCIAL_LINKS = [
 
       <!-- Redes sociales -->
       <div class="mt-5 flex items-center justify-center sm:justify-start gap-3">
-        {SOCIAL_LINKS.map(({ label, href, Icon }) => (
+        {SOCIAL_LINKS.map(({ label, href, type }) => (
           <a
             href={href}
             target="_blank"
@@ -38,7 +39,7 @@ const SOCIAL_LINKS = [
             aria-label={label}
             class="inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500"
           >
-            <Icon class="w-5 h-5" aria-hidden="true" />
+            <SocialIcon type={type} />
           </a>
         ))}
       </div>

@@ -88,7 +88,7 @@ test('COT servicio requerido enfoca el primer campo inválido', async ({ page })
   await expect(page.getByLabel('Tipo de servicio')).toHaveAttribute('aria-invalid', 'true');
 });
 test('COT tarjeta actualiza el desplegable y URL', async ({ page }) => {
-  await page.goto('/cotizacion?campaign=qa'); await page.getByRole('button', { name: 'Seleccionar servicio: Control de palomas' }).click();
+  await page.goto('/cotizacion?campaign=qa'); await page.getByRole('button', { name: 'Control de palomas' }).click();
   await expect(page.getByLabel('Tipo de servicio')).toHaveValue('palomas');
   expect(new URL(page.url()).searchParams.get('campaign')).toBe('qa');
   expect(new URL(page.url()).searchParams.get('service')).toBe('palomas');

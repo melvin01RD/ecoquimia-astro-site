@@ -1,5 +1,7 @@
 # Remediacion de dependencias ? fase 01.2.A
 
+Actualización posterior: la migración y la auditoría de la fase 01.2.A.1 se documentan en [PHASE_01_2_A_1_CERTIFICATION.md](PHASE_01_2_A_1_CERTIFICATION.md). Esta matriz conserva la fotografía histórica de 01.2.A; no describe el árbol posterior a la migración.
+
 Auditoria completa: 56 a 48 (4 criticas, 34 altas, 6 moderadas, 4 bajas al final). Auditoria npm --omit=dev: 10 a 0. Esta ultima excluye dependencias de desarrollo; Astro y su adaptador participan en el build SSR y sus avisos siguen abiertos.
 
 Se actualizaron Zod 3.25.76 a 4.6.7, Nodemailer 7.0.13 a 10.6.7, @astrojs/check 0.9.4 a 0.9.12 y transitivas ajv y fast-uri dentro de rangos admitidos. En copia temporal, Zod y Nodemailer pasaron build, Astro Check, 42 pruebas de correo y 381 ejecuciones Playwright; tras actualizar @astrojs/check se detecto y corrigio frontmatter heredado. El proyecto principal requiere la regresion final documentada en PHASE_01_2_A_CERTIFICATION.md. No se uso audit fix --force ni overrides. Node local 24.21.0 difiere del runtime declarado Node 22.

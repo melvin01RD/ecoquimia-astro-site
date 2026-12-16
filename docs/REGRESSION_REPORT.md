@@ -1,5 +1,9 @@
 # Informe de regresión
 
+## Fase 01.2.A.1
+
+La migración de Astro se validó en copia aislada: dos pasadas completas de 381/381 ejecuciones, 127 por motor y sin reintentos; build, HTML, Astro Check y 69 pruebas de Node aprobados. La primera prueba exploratoria detectó tres fallos de accesibilidad en Cotización que se corrigieron antes de las dos pasadas definitivas. El detalle y los riesgos de dependencias pendientes están en `PHASE_01_2_A_1_CERTIFICATION.md`.
+
 - Suite editorial: 8 PASS tras el build inicial actualizado.
 - Validación telefónica unitaria: 18 PASS, 0 FAIL.
 - Build local: PASS. Astro check: 0 errores, 13 sugerencias.
