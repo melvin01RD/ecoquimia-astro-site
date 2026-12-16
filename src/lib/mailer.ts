@@ -22,6 +22,20 @@ export type SendPayload = {
   replyTo?: string;
 };
 
+export class MailTimeoutError extends Error {
+  constructor() {
+    super("Se agotó el tiempo de espera del servicio de correo");
+    this.name = "MailTimeoutError";
+  }
+}
+
+function timeoutMs(): number {
+  const configured = Number(process.env.MAIL_TIMEOUT_MS ?? 10000);
+  return Number.isFinite(configured) && configured >= 50 && configured <= 12000
+    ? configured
+    : 10000;
+}
+
 function normalizeFrom(raw: string): string {
   // Strip surrounding whitespace, newlines, and wrapping quotes from env vars
   const s = raw.trim().replace(/^["']|["']$/g, "").trim();
@@ -44,20 +58,25 @@ export async function sendMail(payload: SendPayload) {
 
   const resend = getResend();
 
-  const { data, error } = await resend.emails.send({
-    from,
-    to: payload.to,
-    subject: payload.subject,
-    html: payload.html,
-    text: payload.text,
-    replyTo: payload.replyTo,
-  } as Parameters<typeof resend.emails.send>[0]);
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs());
+  try {
+    const { data, error } = await resend.emails.send({
+      from,
+      to: payload.to,
+      subject: payload.subject,
+      html: payload.html,
+      text: payload.text,
+      replyTo: payload.replyTo,
+    } as Parameters<typeof resend.emails.send>[0], { signal: controller.signal });
 
-  if (error) {
-    console.error("[mailer] Resend error:", JSON.stringify(error), "| from:", from);
-    throw new Error(`Resend error: ${error.message || JSON.stringify(error)}`);
+    if (controller.signal.aborted) throw new MailTimeoutError();
+    if (error) {
+      console.error("[mailer] No se pudo entregar el correo al proveedor.");
+      throw new Error("No se pudo entregar el correo al proveedor");
+    }
+    return data;
+  } finally {
+    clearTimeout(timer);
   }
-
-  console.log("[mailer] Email enviado:", data?.id);
-  return data;
 }

@@ -16,6 +16,10 @@ export async function startPreview(port = 0) {
 
   const server = createServer(async (req, res) => {
     try {
+      if (req.method === 'POST' && /^\/api\/(contact|send-email)\/?(?:\?|$)/.test(req.url)) {
+        await handler(req, res);
+        return;
+      }
       if (req.method !== 'GET' && req.method !== 'HEAD') {
         res.writeHead(405).end();
         return;

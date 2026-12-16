@@ -1,0 +1,56 @@
+{
+  "name": "ecoquimia-astro-site",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Landing de Ecoquimia con Astro + Tailwind",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "preview:build": "node tests/helpers/vercel-preview.mjs",
+    "test:editorial-removal": "node --test tests/editorial-removal.test.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check:astro": "astro check",
+    "lint:html": "astro build && html-validate \"dist/**/*.html\"",
+    "check": "npm run check:astro && npm run build && npm run lint:html",
+    "clean": "rimraf dist .astro",
+    "deploy": "vercel --prod",
+    "deploy:prebuilt": "vercel deploy --prod --prebuilt",
+    "predeploy": "npm run check",
+    "predeploy:prebuilt": "npm run check",
+    "logo:gen": "node tools/resize-logo.mjs",
+    "logo:from": "cross-env LOGO_SRC=public/logo/ecoq-logo@2x-transparent.png LOGO_OUT_2X=public/logo/ecoq-logo@2x-transparent-64h.png LOGO_OUT_1X=public/logo/ecoq-logo@1x-transparent-32h.png node tools/resize-logo.mjs"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@astrojs/sitemap": "^3.7.3",
+    "nodemailer": "^7.0.6",
+    "resend": "^6.8.0",
+    "svg-captcha": "^1.4.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@astrojs/tailwind": "^5.1.5",
+    "@astrojs/vercel": "^8.2.11",
+    "@lucide/astro": "latest",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.5.2",
+    "@types/nodemailer": "^7.0.1",
+    "astro": "^5.14.1",
+    "autoprefixer": "^10.4.19",
+    "cross-env": "^10.1.0",
+    "html-validate": "^10.0.0",
+    "postcss": "^8.4.40",
+    "prettier": "^3.3.3",
+    "rimraf": "^6.0.1",
+    "sharp": "^0.33.5",
+    "sharp-cli": "^5.2.0",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.9.2"
+  }
+}

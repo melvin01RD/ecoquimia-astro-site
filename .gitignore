@@ -48,5 +48,8 @@ cypress/videos/
 playwright-report/
 test-results/
 
+# Ruta temporal de la evaluación local
+docs/evidence/migration-eval-path.txt
+
 src/guia_solucion_problemas.md
 src/instrucciones/

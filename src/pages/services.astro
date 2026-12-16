@@ -1,5 +1,3 @@
 ---
-// Page-level fallback: if middleware misses it, redirect permanently to /servicios
-export function GET() {
-  return Response.redirect('/servicios', 301);
-}
+return Astro.redirect('/servicios', 301);
+---

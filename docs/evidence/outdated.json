@@ -1,0 +1,135 @@
+﻿{
+  "@astrojs/check": {
+    "current": "0.9.4",
+    "wanted": "0.9.12",
+    "latest": "0.9.12",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\@astrojs\\check"
+  },
+  "@astrojs/sitemap": {
+    "current": "3.7.3",
+    "wanted": "3.7.8",
+    "latest": "3.7.8",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\@astrojs\\sitemap"
+  },
+  "@astrojs/tailwind": {
+    "current": "5.1.5",
+    "wanted": "5.1.5",
+    "latest": "6.0.2",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\@astrojs\\tailwind"
+  },
+  "@astrojs/vercel": {
+    "current": "8.2.11",
+    "wanted": "8.2.11",
+    "latest": "12.0.2",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\@astrojs\\vercel"
+  },
+  "@lucide/astro": {
+    "current": "0.544.0",
+    "wanted": "1.92.0",
+    "latest": "1.92.0",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\@lucide\\astro"
+  },
+  "@types/node": {
+    "current": "24.13.3",
+    "wanted": "24.19.5",
+    "latest": "26.6.12",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\@types\\node"
+  },
+  "@types/nodemailer": {
+    "current": "7.0.1",
+    "wanted": "7.0.12",
+    "latest": "8.0.2",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\@types\\nodemailer"
+  },
+  "astro": {
+    "current": "5.18.2",
+    "wanted": "5.18.2",
+    "latest": "7.5.2",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\astro"
+  },
+  "autoprefixer": {
+    "current": "10.4.21",
+    "wanted": "10.7.1",
+    "latest": "10.7.1",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\autoprefixer"
+  },
+  "html-validate": {
+    "current": "10.0.0",
+    "wanted": "10.17.1",
+    "latest": "11.29.0",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\html-validate"
+  },
+  "nodemailer": {
+    "current": "7.0.13",
+    "wanted": "7.0.13",
+    "latest": "10.6.7",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\nodemailer"
+  },
+  "postcss": {
+    "current": "8.5.6",
+    "wanted": "8.5.35",
+    "latest": "8.5.35",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\postcss"
+  },
+  "prettier": {
+    "current": "3.6.2",
+    "wanted": "3.10.3",
+    "latest": "3.10.3",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\prettier"
+  },
+  "rimraf": {
+    "current": "6.0.1",
+    "wanted": "6.1.5",
+    "latest": "6.1.5",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\rimraf"
+  },
+  "sharp": {
+    "current": "0.33.5",
+    "wanted": "0.33.5",
+    "latest": "0.35.6",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\sharp"
+  },
+  "sharp-cli": {
+    "current": "5.2.0",
+    "wanted": "5.3.0",
+    "latest": "6.1.1",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\sharp-cli"
+  },
+  "tailwindcss": {
+    "current": "3.4.17",
+    "wanted": "3.4.19",
+    "latest": "4.3.5",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\tailwindcss"
+  },
+  "typescript": {
+    "current": "5.9.2",
+    "wanted": "5.9.3",
+    "latest": "7.0.2",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\typescript"
+  },
+  "zod": {
+    "current": "3.25.76",
+    "wanted": "3.25.76",
+    "latest": "4.6.7",
+    "dependent": "ecoquimia-astro-site-fresh",
+    "location": "C:\\Users\\melvi\\Documents\\05 - Proyecto Ecoquimia\\ecoquimia-astro-site-fresh\\node_modules\\zod"
+  }
+}

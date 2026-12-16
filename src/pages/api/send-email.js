@@ -2,7 +2,10 @@ export const prerender = false;
 export const runtime = "node";
 
 import { config } from '../../config';
-import { sendMail } from '../../lib/mailer';
+import { isValidPhone, normalizePhone } from '../../lib/validation';
+import { services } from '../../data/services';
+import { z } from 'zod';
+import { MailTimeoutError, sendMail } from '../../lib/mailer';
 
 function escapeHtml(str) {
   return String(str)
@@ -17,7 +20,7 @@ export async function POST({ request }) {
   try {
     const data = await request.json();
 
-    const { nombre, email, telefono, servicio, mensaje, website } = data;
+    const { website } = data;
 
     // Honeypot: if the hidden field is filled, treat as spam and no-op.
     if (website && String(website).trim() !== '') {
@@ -27,12 +30,19 @@ export async function POST({ request }) {
       });
     }
 
-    if (!nombre || !email || !telefono || !servicio || !mensaje) {
-      return new Response(JSON.stringify({ error: 'Todos los campos son requeridos' }), {
-        status: 400,
-        headers: { 'Content-Type': 'application/json' },
-      });
+    const schema = z.object({
+      nombre: z.string().trim().min(2).max(100),
+      email: z.string().trim().email().max(254),
+      telefono: z.string().trim().refine(isValidPhone),
+      servicio: z.string().trim().refine(value => services.some(s => s.slug === value || s.title === value)),
+      mensaje: z.string().trim().min(5).max(5000),
+    });
+    const parsed = schema.safeParse(data);
+    if (!parsed.success) {
+      return new Response(JSON.stringify({ error: 'Revisa los datos del formulario.' }), { status: 400, headers: { 'Content-Type': 'application/json' } });
     }
+    const { nombre, email, servicio, mensaje } = parsed.data;
+    const telefono = normalizePhone(parsed.data.telefono);
 
     const configuredFrom = import.meta.env.RESEND_FROM_EMAIL || process.env.RESEND_FROM_EMAIL;
     const fromEmail = configuredFrom || 'Ecoquimia <onboarding@resend.dev>';
@@ -101,9 +111,9 @@ export async function POST({ request }) {
     });
 
   } catch (err) {
-    console.error('[send-email] Error del servidor:', err);
+    console.error('[send-email] No se pudo procesar la solicitud.');
     return new Response(JSON.stringify({ error: 'Error interno del servidor' }), {
-      status: 500,
+      status: err instanceof SyntaxError ? 400 : err instanceof MailTimeoutError ? 504 : 500,
       headers: { 'Content-Type': 'application/json' },
     });
   }

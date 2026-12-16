@@ -2,16 +2,17 @@
 import type { APIRoute } from "astro";
 import { z } from "zod";
 import { config } from "../../config";
-import { sendMail } from "../../lib/mailer";
+import { isValidPhone, normalizePhone } from "../../lib/validation";
+import { MailTimeoutError, sendMail } from "../../lib/mailer";
 
 export const prerender = false;
 
 const schema = z.object({
-  name: z.string().trim().min(2, "El nombre es obligatorio"),
+  name: z.string().trim().min(3, "El nombre debe tener al menos 3 caracteres").max(100),
   email: z.string().trim().email("Correo electrónico no válido"),
-  phone: z.string().trim().optional(),
-  subject: z.string().trim().optional(),
-  message: z.string().trim().min(5, "El mensaje es obligatorio"),
+  phone: z.string().trim().refine(v => !v || isValidPhone(v), "Teléfono dominicano no válido").transform(v => v ? normalizePhone(v) : v).optional(),
+  subject: z.string().trim().max(150).optional(),
+  message: z.string().trim().min(10, "El mensaje debe tener al menos 10 caracteres").max(5000),
   // honeypot del formulario de contacto
   company: z.string().optional(),
 });
@@ -59,10 +60,8 @@ export const POST: APIRoute = async ({ request }) => {
     let msg = "Error al enviar el mensaje";
     if (err instanceof z.ZodError) {
       msg = err.issues[0].message;
-    } else if (err instanceof Error) {
-      msg = err.message;
     }
-    return json({ ok: false, error: msg }, 400);
+    return json({ ok: false, error: msg }, err instanceof z.ZodError || err instanceof SyntaxError ? 400 : err instanceof MailTimeoutError ? 504 : 500);
   }
 };
 
