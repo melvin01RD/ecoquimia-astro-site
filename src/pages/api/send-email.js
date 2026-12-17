@@ -32,7 +32,7 @@ export async function POST({ request }) {
 
     const schema = z.object({
       nombre: z.string().trim().min(2).max(100),
-      email: z.string().trim().email().max(254),
+      email: z.string().trim().max(254).pipe(z.email()),
       telefono: z.string().trim().refine(isValidPhone),
       servicio: z.string().trim().refine(value => services.some(s => s.slug === value || s.title === value)),
       mensaje: z.string().trim().min(5).max(5000),

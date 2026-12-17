@@ -1,5 +1,9 @@
 # Informe de regresión
 
+## Fase 01.2.A.2
+
+Sobre el build local posterior al parche, a la resolución del peer y a las correcciones de calidad: `npm ci`, build y validación HTML PASS; Astro Check 0 errores, 0 advertencias y 0 sugerencias; 69/69 pruebas complementarias PASS. Playwright con la configuración oficial y retries 0: primera pasada 381/381 y segunda pasada consecutiva 381/381 (127 por navegador). Se utilizaron proveedores simulados, sin enviar correos reales. Los detalles de la comparación visual están en `VISUAL_REGRESSION_REPORT.md`; el hallazgo alto de `tar` continúa abierto y se analiza en `REMAINING_DEPENDENCIES.md`.
+
 ## Fase 01.2.A.1
 
 La migración de Astro se validó en copia aislada: dos pasadas completas de 381/381 ejecuciones, 127 por motor y sin reintentos; build, HTML, Astro Check y 69 pruebas de Node aprobados. La primera prueba exploratoria detectó tres fallos de accesibilidad en Cotización que se corrigieron antes de las dos pasadas definitivas. El detalle y los riesgos de dependencias pendientes están en `PHASE_01_2_A_1_CERTIFICATION.md`.

@@ -1,0 +1,811 @@
+{
+  "baseline": "6c76c4e",
+  "externalResources": "blocked in both builds",
+  "results": [
+    {
+      "name": "inicio",
+      "route": "/",
+      "viewport": [
+        375,
+        812
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          375,
+          4955
+        ],
+        [
+          375,
+          4955
+        ]
+      ],
+      "changedPixelPercent": 2.988
+    },
+    {
+      "name": "nosotros",
+      "route": "/nosotros",
+      "viewport": [
+        375,
+        812
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          375,
+          2544
+        ],
+        [
+          375,
+          2544
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "servicios",
+      "route": "/servicios",
+      "viewport": [
+        375,
+        812
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          375,
+          3866
+        ],
+        [
+          375,
+          3866
+        ]
+      ],
+      "changedPixelPercent": 3.703
+    },
+    {
+      "name": "contacto",
+      "route": "/contacto",
+      "viewport": [
+        375,
+        812
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          375,
+          2650
+        ],
+        [
+          375,
+          2650
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "cotizacion",
+      "route": "/cotizacion",
+      "viewport": [
+        375,
+        812
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          375,
+          2929
+        ],
+        [
+          375,
+          2929
+        ]
+      ],
+      "changedPixelPercent": 0.015
+    },
+    {
+      "name": "politicas",
+      "route": "/politicas",
+      "viewport": [
+        375,
+        812
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          375,
+          3018
+        ],
+        [
+          375,
+          3018
+        ]
+      ],
+      "changedPixelPercent": 0.002
+    },
+    {
+      "name": "404",
+      "route": "/404",
+      "viewport": [
+        375,
+        812
+      ],
+      "statuses": [
+        404,
+        404
+      ],
+      "imageDimensions": [
+        [
+          375,
+          1810
+        ],
+        [
+          375,
+          1810
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "inicio",
+      "route": "/",
+      "viewport": [
+        390,
+        844
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          390,
+          4963
+        ],
+        [
+          390,
+          4963
+        ]
+      ],
+      "changedPixelPercent": 1.928
+    },
+    {
+      "name": "nosotros",
+      "route": "/nosotros",
+      "viewport": [
+        390,
+        844
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          390,
+          2494
+        ],
+        [
+          390,
+          2494
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "servicios",
+      "route": "/servicios",
+      "viewport": [
+        390,
+        844
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          390,
+          3866
+        ],
+        [
+          390,
+          3866
+        ]
+      ],
+      "changedPixelPercent": 2.352
+    },
+    {
+      "name": "contacto",
+      "route": "/contacto",
+      "viewport": [
+        390,
+        844
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          390,
+          2650
+        ],
+        [
+          390,
+          2650
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "cotizacion",
+      "route": "/cotizacion",
+      "viewport": [
+        390,
+        844
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          390,
+          2913
+        ],
+        [
+          390,
+          2913
+        ]
+      ],
+      "changedPixelPercent": 0.014
+    },
+    {
+      "name": "politicas",
+      "route": "/politicas",
+      "viewport": [
+        390,
+        844
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          390,
+          3018
+        ],
+        [
+          390,
+          3018
+        ]
+      ],
+      "changedPixelPercent": 0.002
+    },
+    {
+      "name": "404",
+      "route": "/404",
+      "viewport": [
+        390,
+        844
+      ],
+      "statuses": [
+        404,
+        404
+      ],
+      "imageDimensions": [
+        [
+          390,
+          1842
+        ],
+        [
+          390,
+          1842
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "inicio",
+      "route": "/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          768,
+          3269
+        ],
+        [
+          768,
+          3269
+        ]
+      ],
+      "changedPixelPercent": 1.471
+    },
+    {
+      "name": "nosotros",
+      "route": "/nosotros",
+      "viewport": [
+        768,
+        1024
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          768,
+          1758
+        ],
+        [
+          768,
+          1758
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "servicios",
+      "route": "/servicios",
+      "viewport": [
+        768,
+        1024
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          768,
+          2328
+        ],
+        [
+          768,
+          2328
+        ]
+      ],
+      "changedPixelPercent": 1.947
+    },
+    {
+      "name": "contacto",
+      "route": "/contacto",
+      "viewport": [
+        768,
+        1024
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          768,
+          1920
+        ],
+        [
+          768,
+          1920
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "cotizacion",
+      "route": "/cotizacion",
+      "viewport": [
+        768,
+        1024
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          768,
+          1967
+        ],
+        [
+          768,
+          1967
+        ]
+      ],
+      "changedPixelPercent": 0.011
+    },
+    {
+      "name": "politicas",
+      "route": "/politicas",
+      "viewport": [
+        768,
+        1024
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          768,
+          2456
+        ],
+        [
+          768,
+          2456
+        ]
+      ],
+      "changedPixelPercent": 0.001
+    },
+    {
+      "name": "404",
+      "route": "/404",
+      "viewport": [
+        768,
+        1024
+      ],
+      "statuses": [
+        404,
+        404
+      ],
+      "imageDimensions": [
+        [
+          768,
+          1758
+        ],
+        [
+          768,
+          1758
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "inicio",
+      "route": "/",
+      "viewport": [
+        1366,
+        768
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1366,
+          2426
+        ],
+        [
+          1366,
+          2426
+        ]
+      ],
+      "changedPixelPercent": 1.131
+    },
+    {
+      "name": "nosotros",
+      "route": "/nosotros",
+      "viewport": [
+        1366,
+        768
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1366,
+          1350
+        ],
+        [
+          1366,
+          1350
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "servicios",
+      "route": "/servicios",
+      "viewport": [
+        1366,
+        768
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1366,
+          1706
+        ],
+        [
+          1366,
+          1706
+        ]
+      ],
+      "changedPixelPercent": 1.517
+    },
+    {
+      "name": "contacto",
+      "route": "/contacto",
+      "viewport": [
+        1366,
+        768
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1366,
+          1696
+        ],
+        [
+          1366,
+          1696
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "cotizacion",
+      "route": "/cotizacion",
+      "viewport": [
+        1366,
+        768
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1366,
+          1743
+        ],
+        [
+          1366,
+          1743
+        ]
+      ],
+      "changedPixelPercent": 0.007
+    },
+    {
+      "name": "politicas",
+      "route": "/politicas",
+      "viewport": [
+        1366,
+        768
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1366,
+          2204
+        ],
+        [
+          1366,
+          2204
+        ]
+      ],
+      "changedPixelPercent": 0.001
+    },
+    {
+      "name": "404",
+      "route": "/404",
+      "viewport": [
+        1366,
+        768
+      ],
+      "statuses": [
+        404,
+        404
+      ],
+      "imageDimensions": [
+        [
+          1366,
+          1302
+        ],
+        [
+          1366,
+          1302
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "inicio",
+      "route": "/",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1920,
+          2478
+        ],
+        [
+          1920,
+          2478
+        ]
+      ],
+      "changedPixelPercent": 0.782
+    },
+    {
+      "name": "nosotros",
+      "route": "/nosotros",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1920,
+          1614
+        ],
+        [
+          1920,
+          1614
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "servicios",
+      "route": "/servicios",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1920,
+          1706
+        ],
+        [
+          1920,
+          1706
+        ]
+      ],
+      "changedPixelPercent": 1.08
+    },
+    {
+      "name": "contacto",
+      "route": "/contacto",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1920,
+          1696
+        ],
+        [
+          1920,
+          1696
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "cotizacion",
+      "route": "/cotizacion",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1920,
+          1743
+        ],
+        [
+          1920,
+          1743
+        ]
+      ],
+      "changedPixelPercent": 0.005
+    },
+    {
+      "name": "politicas",
+      "route": "/politicas",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "statuses": [
+        200,
+        200
+      ],
+      "imageDimensions": [
+        [
+          1920,
+          2204
+        ],
+        [
+          1920,
+          2204
+        ]
+      ],
+      "changedPixelPercent": 0
+    },
+    {
+      "name": "404",
+      "route": "/404",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "statuses": [
+        404,
+        404
+      ],
+      "imageDimensions": [
+        [
+          1920,
+          1614
+        ],
+        [
+          1920,
+          1614
+        ]
+      ],
+      "changedPixelPercent": 0
+    }
+  ]
+}

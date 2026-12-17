@@ -41,6 +41,7 @@
     "@playwright/test": "^1.66.0",
     "@types/node": "^24.5.2",
     "@types/nodemailer": "^7.0.1",
+    "@vercel/functions": "^3.13.0",
     "astro": "^7.5.2",
     "autoprefixer": "^10.4.19",
     "cross-env": "^10.1.0",
@@ -52,5 +53,10 @@
     "sharp-cli": "^6.1.1",
     "tailwindcss": "^3.4.10",
     "typescript": "^5.9.2"
+  },
+  "overrides": {
+    "@vercel/routing-utils": {
+      "path-to-regexp@6.1.0": "6.3.0"
+    }
   }
 }

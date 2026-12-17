@@ -1,5 +1,7 @@
 # Remediacion de dependencias ? fase 01.2.A
 
+Actualización 01.2.A.2: el parche de `path-to-regexp`, la resolución del peer y los riesgos que permanecen se documentan en [REMAINING_DEPENDENCIES.md](REMAINING_DEPENDENCIES.md). La matriz siguiente es histórica.
+
 Actualización posterior: la migración y la auditoría de la fase 01.2.A.1 se documentan en [PHASE_01_2_A_1_CERTIFICATION.md](PHASE_01_2_A_1_CERTIFICATION.md). Esta matriz conserva la fotografía histórica de 01.2.A; no describe el árbol posterior a la migración.
 
 Auditoria completa: 56 a 48 (4 criticas, 34 altas, 6 moderadas, 4 bajas al final). Auditoria npm --omit=dev: 10 a 0. Esta ultima excluye dependencias de desarrollo; Astro y su adaptador participan en el build SSR y sus avisos siguen abiertos.

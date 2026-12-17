@@ -9,7 +9,7 @@ export const prerender = false;
 
 const schema = z.object({
   name: z.string().trim().min(3, "El nombre debe tener al menos 3 caracteres").max(100),
-  email: z.string().trim().email("Correo electrónico no válido"),
+  email: z.string().trim().pipe(z.email("Correo electrónico no válido")),
   phone: z.string().trim().refine(v => !v || isValidPhone(v), "Teléfono dominicano no válido").transform(v => v ? normalizePhone(v) : v).optional(),
   subject: z.string().trim().max(150).optional(),
   message: z.string().trim().min(10, "El mensaje debe tener al menos 10 caracteres").max(5000),
