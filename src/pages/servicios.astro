@@ -9,23 +9,6 @@ import { buildWhatsAppUrl } from "../config/business";
 
 export const prerender = true;
 
-// JSON-LD SEO
-const listJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  name: "Servicios de control de plagas",
-  itemListElement: services.map((s, i) => ({
-    "@type": "ListItem",
-    position: i + 1,
-    item: {
-      "@type": "Service",
-      name: s.title,
-      description: s.description,
-      image: s.imgSrc?.src
-    },
-  })),
-};
-
 const whatsappHref = buildWhatsAppUrl(config.contact.whatsappText);
 ---
 

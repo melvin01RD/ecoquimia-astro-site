@@ -45,8 +45,28 @@ temp/
 # === Testing (si usas luego) ===
 cypress/screenshots/
 cypress/videos/
+# Playwright - Artefactos temporales
 playwright-report/
 test-results/
+blob-report/
+playwright/.cache/
+
+# QA - Evidencias visuales generadas
+docs/evidence/**/*.png
+docs/evidence/**/*.jpg
+docs/evidence/**/*.jpeg
+docs/evidence/**/*.webp
+docs/evidence/**/*.gif
+
+# Videos y trazas de evidencias
+docs/evidence/**/*.webm
+docs/evidence/**/*.mp4
+docs/evidence/**/*.zip
+
+# Ruta temporal de la evaluación local
+docs/evidence/migration-eval-path.txt
+# Archivos auxiliares y logs de la auditoría externa, conservados localmente
+docs/evidence/regression/external-audit-local/
 
 src/guia_solucion_problemas.md
 src/instrucciones/

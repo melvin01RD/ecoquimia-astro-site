@@ -9,7 +9,7 @@ import {
 const envSchema = z.object({
   PUBLIC_SITE_ORIGIN: z.string().default("*"),
   PUBLIC_SITE_URL: z.string().default("http://localhost"),
-  CONTACT_TO: z.string().email().default(EMAIL_COMMERCIAL),
+  CONTACT_TO: z.email().default(EMAIL_COMMERCIAL),
   CONTACT_FROM: z.string().default(EMAIL_COMMERCIAL),
   RESEND_API_KEY: z.string().optional(),
   RESEND_FROM_EMAIL: z.string().optional(),
