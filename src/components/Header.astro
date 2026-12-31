@@ -113,6 +113,10 @@ const isActive = (href: string) => pathname === href || (href !== "/" && pathnam
     function lockBodyScroll(lock) {
       if (mqDesktop.matches) lock = false;
       if (lock === scrollLocked) return;
+      // Keep the width of a classic scrollbar (0 with overlay ones) so the text
+      // does not reflow and move the page when it disappears.
+      const scrollbarWidth = window.innerWidth - scrollRoot.clientWidth;
+      scrollRoot.style.paddingRight = lock && scrollbarWidth > 0 ? `${scrollbarWidth}px` : "";
       scrollRoot.classList.toggle("overflow-hidden", lock);
       scrollLocked = lock;
     }
