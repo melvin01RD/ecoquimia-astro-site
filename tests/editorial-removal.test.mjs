@@ -78,12 +78,12 @@ test('TC05 - all main pages still return 200', async () => {
 test('TC06 - commercial services and images remain available', async () => {
   for (const path of ['/', '/servicios', '/cotizacion']) {
     const html = await (await request(path, 200)).text();
-    for (const label of ['Desinsectación', 'Desratización', 'Tratamiento antitermitas']) {
+    for (const label of ['Desinsectación', 'Desratización', 'Tratamiento contra comején y termitas']) {
       assert.ok(html.includes(label), `${path}: missing ${label}`);
     }
   }
   const html = await (await request('/servicios', 200)).text();
-  for (const word of ['Cucarachas', 'roedores', 'Tratamiento de termitas']) assert.ok(html.includes(word));
+  for (const word of ['Cucarachas', 'roedores', 'Tratamiento de comején y termitas']) assert.ok(html.includes(word));
   const sources = [...html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map((match) => match[1]);
   assert.ok(sources.length >= 6);
   for (const source of new Set(sources)) {

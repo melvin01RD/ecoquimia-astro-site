@@ -3,7 +3,10 @@ import { Image } from "astro:assets";
 import type { Service } from "../data/services";
 import ServiceIcon from "./ServiceIcon.astro";
 
-const { service } = Astro.props as { service: Service };
+const { service, headingLevel: Heading = "h3" } = Astro.props as {
+  service: Service;
+  headingLevel?: "h2" | "h3";
+};
 const hasImage = Boolean(service.imgSrc);
 ---
 
@@ -15,7 +18,7 @@ const hasImage = Boolean(service.imgSrc);
       loading="lazy"
       width={640}
       height={384}
-      class="w-full h-48 object-cover"
+      class="w-full h-auto aspect-[5/3] object-cover"
     />
   )}
 
@@ -26,7 +29,7 @@ const hasImage = Boolean(service.imgSrc);
       </div>
     )}
 
-    <h3 class="font-bold text-lg text-zinc-900">{service.title}</h3>
+    <Heading class="font-bold text-lg text-zinc-900">{service.title}</Heading>
     <p class="text-sm text-zinc-600 mt-1">{service.description}</p>
 
     {service?.bullets?.length ? (

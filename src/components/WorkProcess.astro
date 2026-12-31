@@ -1,0 +1,25 @@
+---
+const steps = [
+  { title: "Nos escribes", text: "Cuéntanos qué plaga tienes y dónde, por WhatsApp o por el formulario." },
+  { title: "Inspeccionamos", text: "Evaluamos el lugar, identificamos la plaga y te damos una cotización." },
+  { title: "Aplicamos", text: "Realizamos el tratamiento indicado para tu espacio y tu tipo de plaga." },
+  { title: "Damos seguimiento", text: "Te dejamos recomendaciones y la garantía por escrito." },
+];
+---
+
+<section class="container-max pb-16" aria-labelledby="process-title">
+  <div class="text-center">
+    <h2 id="process-title" class="text-2xl md:text-3xl font-bold text-zinc-900">Cómo trabajamos</h2>
+    <div class="mx-auto mt-3 h-1.5 w-20 rounded-full bg-brand"></div>
+  </div>
+
+  <ol class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    {steps.map((step, index) => (
+      <li class="surface rounded-app p-6">
+        <span class="grid h-10 w-10 place-items-center rounded-full bg-emerald-100 font-bold" aria-hidden="true">{index + 1}</span>
+        <h3 class="mt-4 text-lg font-bold">{step.title}</h3>
+        <p class="mt-1 text-sm">{step.text}</p>
+      </li>
+    ))}
+  </ol>
+</section>

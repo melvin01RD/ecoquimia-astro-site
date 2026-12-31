@@ -46,12 +46,12 @@ export const services: Service[] = [
     imgAlt: "Sanitización",
   },
   {
-    title: "Tratamiento antitermitas",
-    description: "Barreras químicas y protección preventiva de madera en obra.",
+    title: "Tratamiento contra comején y termitas",
+    description: "Barreras químicas contra comején y protección preventiva de madera en obra.",
     bullets: ["Inspección con sonda", "Garantía por escrito", "Plan de mantenimiento"],
     slug: "antitermitas",
     imgSrc: antitermitasImg,
-    imgAlt: "Tratamiento de termitas",
+    imgAlt: "Tratamiento de comején y termitas",
   },
   {
     title: "Limpieza de tanques",

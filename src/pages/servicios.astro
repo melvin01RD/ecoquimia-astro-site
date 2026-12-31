@@ -4,6 +4,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { services } from "../data/services"; // Importamos la data con imágenes
 import ServiceCard from "../components/ServiceCard.astro";
+import VisitPreparation from "../components/VisitPreparation.astro";
 import { config } from "../config";
 import { buildWhatsAppUrl } from "../config/business";
 
@@ -12,7 +13,7 @@ export const prerender = true;
 const whatsappHref = buildWhatsAppUrl(config.contact.whatsappText);
 ---
 
-<Base title="Servicios — Ecoquimia" description="Servicios de fumigación y control de plagas en Santo Domingo: desinsectación, desratización, termitas y sanitización. Cobertura en toda República Dominicana.">
+<Base title="Fumigación, comején y control de plagas — Ecoquimia" description="Servicios de fumigación y control de plagas en Santo Domingo: desinsectación, desratización, comején, termitas y sanitización. Cobertura en toda República Dominicana.">
   <Header slot="header" />
 
   <div>
@@ -28,7 +29,7 @@ const whatsappHref = buildWhatsAppUrl(config.contact.whatsappText);
       </div>
 
       <div class="mt-10 grid gap-5 sm:gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {services.map((s) => <ServiceCard service={s} />)}
+        {services.map((s) => <ServiceCard service={s} headingLevel="h2" />)}
       </div>
 
       <div class="mt-10 flex flex-wrap gap-3 justify-center">
@@ -46,6 +47,8 @@ const whatsappHref = buildWhatsAppUrl(config.contact.whatsappText);
         </a>
       </div>
     </section>
+
+    <VisitPreparation />
   </div>
 
   <Footer slot="footer" />

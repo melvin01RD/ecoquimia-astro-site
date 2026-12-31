@@ -1,0 +1,26 @@
+---
+import { CircleCheck } from "@lucide/astro";
+
+const tips = [
+  "Guarda alimentos, platos y utensilios de cocina.",
+  "Saca las mascotas y pregúntanos qué hacer con las peceras.",
+  "Despeja los bordes de las paredes y el área debajo del fregadero.",
+  "Avísanos si en el lugar hay niños, embarazadas o personas con asma o alergias.",
+  "No vuelvas al área tratada hasta que se cumpla el tiempo que indique el técnico.",
+];
+---
+
+<section class="container-max pb-16" aria-labelledby="preparation-title">
+  <div class="surface rounded-app mx-auto max-w-3xl p-6 md:p-8">
+    <h2 id="preparation-title" class="text-2xl font-bold">Cómo prepararte para la visita</h2>
+    <p class="mt-2">Sigue estos pasos y las indicaciones que te dé el técnico para tu caso.</p>
+    <ul class="mt-5 space-y-3">
+      {tips.map((tip) => (
+        <li class="flex items-start gap-3">
+          <CircleCheck class="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />
+          <span>{tip}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
