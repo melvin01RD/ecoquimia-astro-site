@@ -81,6 +81,9 @@
       radial-gradient(circle at top, rgba(200, 216, 106, 0.18), transparent 35%),
       linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(246, 243, 234, 0.96));
     overflow-x: hidden;
+    /* clip does not create a scroll container, so the sticky header keeps working
+       while the mobile menu locks scrolling on <html>. */
+    overflow-x: clip;
   }
 
   .theme-dark { @apply bg-zinc-950 text-white; color-scheme: dark; }

@@ -48,7 +48,7 @@ const isActive = (href: string) => pathname === href || (href !== "/" && pathnam
       id="navToggle"
       type="button"
       class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-2xl border border-[color:var(--color-border-strong)] bg-white/80 text-[color:var(--color-forest)] shadow-sm md:hidden"
-      aria-label="Abrir menu"
+      aria-label="Abrir menú"
       aria-controls="mobileMenu"
       aria-expanded="false"
     >
@@ -62,7 +62,7 @@ const isActive = (href: string) => pathname === href || (href !== "/" && pathnam
     id="mobileMenu"
     class="hidden w-full max-w-full overflow-x-hidden border-t border-[color:var(--color-border)] bg-[color:var(--color-cream)] md:hidden"
   >
-    <nav class="nav-mobile container-max box-border w-full max-w-full py-4" aria-label="Movil">
+    <nav class="nav-mobile container-max box-border w-full max-w-full py-4" aria-label="Móvil">
       <ul class="flex flex-col gap-1">
         {links.map((link) => (
           <li>
@@ -78,6 +78,10 @@ const isActive = (href: string) => pathname === href || (href !== "/" && pathnam
           </li>
         ))}
       </ul>
+
+      <a href="/cotizacion" class="btn btn-accent mt-3 w-full" data-close aria-current={isActive("/cotizacion") ? "page" : undefined}>
+        Cotización
+      </a>
 
       <div class="pb-[max(env(safe-area-inset-bottom),0.5rem)]"></div>
     </nav>
@@ -95,8 +99,10 @@ const isActive = (href: string) => pathname === href || (href !== "/" && pathnam
     const BURGER = "M4 7h16M4 12h16M4 17h16";
     const CLOSE = "M6 6l12 12M6 18L18 6";
     const header = btn.closest("header");
-    const scrollRoots = [document.documentElement, document.body];
-    let previousScrollLocks = null;
+    // Lock only <html>: overflow-hidden on <body> too would turn it into a scroll
+    // container and push the sticky header (and this menu) off screen.
+    const scrollRoot = document.documentElement;
+    let scrollLocked = false;
 
     // Use the rendered header height, including text zoom, for the panel's limit.
     const headerObserver = new ResizeObserver(() => {
@@ -106,20 +112,16 @@ const isActive = (href: string) => pathname === href || (href !== "/" && pathnam
 
     function lockBodyScroll(lock) {
       if (mqDesktop.matches) lock = false;
-      if (lock && !previousScrollLocks) {
-        previousScrollLocks = scrollRoots.map((root) => root.classList.contains("overflow-hidden"));
-        scrollRoots.forEach((root) => root.classList.add("overflow-hidden"));
-      } else if (!lock && previousScrollLocks) {
-        scrollRoots.forEach((root, index) => root.classList.toggle("overflow-hidden", previousScrollLocks[index]));
-        previousScrollLocks = null;
-      }
+      if (lock === scrollLocked) return;
+      scrollRoot.classList.toggle("overflow-hidden", lock);
+      scrollLocked = lock;
     }
 
     function setOpen(open) {
       open = open && !mqDesktop.matches;
       const focusWasInPanel = panel.contains(document.activeElement);
       btn.setAttribute("aria-expanded", String(open));
-      btn.setAttribute("aria-label", open ? "Cerrar menu" : "Abrir menu");
+      btn.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
       panel.classList.toggle("hidden", !open);
       if (burgerPath) burgerPath.setAttribute("d", open ? CLOSE : BURGER);
       lockBodyScroll(open);
